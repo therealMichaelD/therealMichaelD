@@ -63,7 +63,7 @@ I'm a graduate engineering student at Dartmouth's Thayer School of Engineering. 
   </tr>
 </table>
 
-**More:** [StudyBeer](https://github.com/therealMichaelD/studybeer) (gamified to-do app, React Native) · [Arduino oscilloscope](https://github.com/therealMichaelD/Arduino_Oscilloscope) · [Arduino multimeter](https://github.com/therealMichaelD/Arduino_Multimeter_Code) · [Source for michaeldang.me](https://github.com/therealMichaelD/Michael-portfolio)
+**More:** [Lane detection](https://github.com/therealMichaelD/engs111-lane-detection) (classical computer vision, MATLAB) · [StudyBeer](https://github.com/therealMichaelD/studybeer) (gamified to-do app, React Native) · [Arduino oscilloscope](https://github.com/therealMichaelD/Arduino_Oscilloscope) · [Arduino multimeter](https://github.com/therealMichaelD/Arduino_Multimeter_Code) · [Source for michaeldang.me](https://github.com/therealMichaelD/Michael-portfolio)
 
 ## 🧰 Tech stack
 
