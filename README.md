@@ -12,14 +12,9 @@
 
 I'm a graduate engineering student at Dartmouth's Thayer School of Engineering. I like owning the whole stack: the product people use, the data and models underneath it, and sometimes the hardware too.
 
-- 🚀 Building **[Cheetly](https://www.cheetly.app)** on the side: 50+ users and 200+ documents in its first 3 months
 - 🎓 Dartmouth: BE, Electrical Engineering concentration (Jun. 2026) · Master of Engineering Management (in progress) · MEng in Artificial Intelligence (expected Dec. 2027)
 - 📚 Bard College at Simon's Rock: BA in Physics, summa cum laude
 - 💼 Looking for **Summer 2027 internships** in product, engineering and tech
-
-## 📊 Highlights
-
-<img src="assets/highlights.png" width="100%" alt="50+ Cheetly users in its first 3 months. 95% Cheetly generation success, up from 70%. 414 automated tests in the Aisley codebase. 0.146 Brier score over 2,214 walk-forward forecasts. 32 multiply-accumulate units in parallel on a Zynq FPGA.">
 
 ## 🛠️ Featured projects
 
