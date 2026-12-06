@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Michael Dang. I build AI products and the hardware and data systems behind them. Dartmouth Engineering: BE (EE), MEM, MEng in AI. Open to Summer 2027 internships.">
+  <img src="assets/banner-aurora.png" width="100%" alt="Michael Dang. I build AI products and the hardware and data systems behind them. Dartmouth Engineering: BE (EE), MEM, MEng in AI. Open to Summer 2027 internships.">
 </p>
 
 <p align="center">
