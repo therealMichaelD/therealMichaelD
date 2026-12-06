@@ -16,7 +16,7 @@ I'm a graduate engineering student at Dartmouth's Thayer School of Engineering. 
 | **[Fixed-point OMP on FPGA](https://github.com/therealMichaelD/engs109-omp-fpga)** | Compressed-sensing ECG recovery on a Zynq-7020: 32 parallel multiply-accumulate units in the FPGA fabric, least-squares solve on the ARM core. Team of 3. | C, FPGA (Zynq-7020), Python |
 | **[LaughLoop](https://github.com/therealMichaelD/laughloop)** | Solo entry to the Build with Gemma hackathon: a joke-writing copilot that shows how the best line changes from one audience to another. [Live demo](https://laughloop-psi.vercel.app/) | TypeScript, Next.js, Gemma |
 | **[Kalshi weather-market system](https://github.com/therealMichaelD/kalshi-weather-bot)** | Research and paper-trading system across 3,085 NYC daily-temperature contracts, joining Kalshi order books with NOAA/NWS records; 0.146 Brier score over 2,214 walk-forward predictions. | Python (asyncio, pandas, pydantic), SQLite |
-| **[ESP32 smart power meter](https://github.com/therealMichaelD/ESP32_SmartMeter_Code)** | An ESP32 reads an INA219 sensor over I2C and streams real-time current, voltage and power to a live dashboard, calibrated to within 1.5%. | C++ (Arduino), Processing |
+| **[ESP32 smart power meter](https://github.com/therealMichaelD/ESP32_SmartMeter_Code)** | An ESP32 reads an INA219 sensor over I2C and streams real-time current, voltage and power to a live dashboard with CSV logging. | C++ (Arduino), Processing |
 | **[StudyBeer](https://github.com/therealMichaelD/studybeer)** | Gamified to-do app: finish your task list to unlock a reward you picked. | React Native (Expo), TypeScript, Supabase |
 
 ## Toolbox
